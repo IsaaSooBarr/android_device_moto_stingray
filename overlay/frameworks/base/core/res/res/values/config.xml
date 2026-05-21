@@ -57,6 +57,13 @@
         <item>"9,1"</item>
     </string-array>
 
+    <!-- exclude the none-billable APNs for data usage calculation -->
+    <integer-array translatable="false" name="config_data_usage_network_types">
+        <item>0</item> <!-- TYPE_MOBILE -->
+        <item>4</item> <!-- TYPE_MOBILE_DUN -->
+        <item>5</item> <!-- TYPE_MOBILE_HIPRI -->
+    </integer-array>
+
     <!-- Array of allowable ConnectivityManager network types for tethering -->
     <integer-array translatable="false" name="config_tether_upstream_types">
         <item>0</item>
